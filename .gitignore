@@ -1,0 +1,7 @@
+*
+!.gitignore
+!metadata.json
+!ga/
+!ga/**
+!icons/
+!icons/**
