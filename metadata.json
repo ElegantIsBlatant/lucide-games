@@ -299,16 +299,11 @@
     "id": 22,
     "name": "A Small World Cup",
     "slug": "a-small-world-cup",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/a-small-world-cup.html",
-    "iconPath": "icons/a-small-world-cup.png",
+    "iconPath": "icons/a-small-world-cup.webp",
     "extra": {
-      "id": 435,
-      "author": "rujogames",
-      "authorLink": "https://rujogames.itch.io/a-small-world-cup",
-      "tags": [
-        "Sports"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -395,62 +390,29 @@
   },
   {
     "id": 31,
-    "name": "Achievement Unlocked",
+    "name": "achievement unlocked",
     "slug": "achievement-unlocked",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/achievement-unlocked.html",
-    "iconPath": "icons/achievement-unlocked.png",
-    "extra": {
-      "id": 60,
-      "author": "jmtb02",
-      "authorLink": "https://jmtb02.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "iconPath": "icons/achievement-unlocked.jpg"
   },
   {
     "id": 32,
-    "name": "Achievement Unlocked 2",
+    "name": "achievement unlocked 2",
     "slug": "achievement-unlocked-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/achievement-unlocked-2.html",
-    "iconPath": "icons/achievement-unlocked-2.png",
-    "extra": {
-      "id": 61,
-      "author": "jmtb02",
-      "authorLink": "https://jmtb02.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "iconPath": "icons/achievement-unlocked-2.jpg"
   },
   {
     "id": 33,
     "name": "Achievement Unlocked 3",
     "slug": "achievement-unlocked-3",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/achievement-unlocked-3.html",
     "iconPath": "icons/achievement-unlocked-3.png",
     "extra": {
-      "id": 62,
-      "author": "jmtb02",
-      "authorLink": "https://jmtb02.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
+      "directory": "achievementunlocked3"
     }
   },
   {
@@ -655,22 +617,13 @@
   },
   {
     "id": 52,
-    "name": "Amanda the Adventurer",
-    "slug": "amanda-the-adventurer",
-    "source": "gn-math",
-    "gamePath": "ga/amanda-the-adventurer.html",
-    "iconPath": "icons/amanda-the-adventurer.png",
+    "name": "Amanda the adventurer, Webport",
+    "slug": "amanda-the-adventurer-webport",
+    "source": "truffled",
+    "gamePath": "ga/amanda-the-adventurer-webport.html",
+    "iconPath": "icons/amanda-the-adventurer-webport.webp",
     "extra": {
-      "id": 450,
-      "author": "MANGLEDmaw Games, DreadXP",
-      "authorLink": "https://store.steampowered.com/app/2166060/Amanda_the_Adventurer",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Puzzle"
-      ]
+      "frameType": "unity"
     }
   },
   {
@@ -944,22 +897,13 @@
   },
   {
     "id": 75,
-    "name": "Arthur's Nightmare",
-    "slug": "arthur-s-nightmare",
-    "source": "gn-math",
-    "gamePath": "ga/arthur-s-nightmare.html",
-    "iconPath": "icons/arthur-s-nightmare.png",
+    "name": "Arthur's Nightmare, Webport",
+    "slug": "arthur-s-nightmare-webport",
+    "source": "truffled",
+    "gamePath": "ga/arthur-s-nightmare-webport.html",
+    "iconPath": "icons/arthur-s-nightmare-webport.webp",
     "extra": {
-      "id": 645,
-      "author": "Varun R.",
-      "authorLink": "https://varunramesh.itch.io/arthurs-nightmare",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Puzzle"
-      ]
+      "frameType": "unity"
     }
   },
   {
@@ -1199,17 +1143,11 @@
     "id": 92,
     "name": "Bad Time Simulator",
     "slug": "bad-time-simulator",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/bad-time-simulator.html",
     "iconPath": "icons/bad-time-simulator.png",
     "extra": {
-      "id": 472,
-      "author": "jcw87",
-      "authorLink": "https://jcw87.github.io/c2-sans-fight/",
-      "tags": [
-        "Action",
-        "Rhythm"
-      ]
+      "directory": "badtimesimulator"
     }
   },
   {
@@ -1511,16 +1449,11 @@
     "id": 114,
     "name": "Basket Random",
     "slug": "basket-random",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/basket-random.html",
     "iconPath": "icons/basket-random.png",
     "extra": {
-      "id": 66,
-      "author": "RHM Interactive OÜ",
-      "authorLink": "https://play.google.com/store/apps/dev?id=9182049342574405049&hl=en_US",
-      "tags": [
-        "Sports"
-      ]
+      "directory": "basketrandom"
     }
   },
   {
@@ -1541,18 +1474,13 @@
   },
   {
     "id": 116,
-    "name": "Basketball Stars",
+    "name": "Basketball stars",
     "slug": "basketball-stars",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/basketball-stars.html",
-    "iconPath": "icons/basketball-stars.png",
+    "iconPath": "icons/basketball-stars.webp",
     "extra": {
-      "id": 272,
-      "author": "MadPuffers",
-      "authorLink": "https://poki.com/en/g/basketball-stars",
-      "tags": [
-        "Sports"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -1872,18 +1800,13 @@
   },
   {
     "id": 140,
-    "name": "BitLife",
+    "name": "Bitlife",
     "slug": "bitlife",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/bitlife.html",
     "iconPath": "icons/bitlife.png",
     "extra": {
-      "id": 70,
-      "author": "Candywriter",
-      "authorLink": "https://candywriter.com",
-      "tags": [
-        "Simulation"
-      ]
+      "directory": "bitlife"
     }
   },
   {
@@ -1940,17 +1863,11 @@
     "id": 144,
     "name": "Block Blast",
     "slug": "block-blast",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/block-blast.html",
-    "iconPath": "icons/block-blast.png",
+    "iconPath": "icons/block-blast.webp",
     "extra": {
-      "id": 6,
-      "author": "reunbozdo",
-      "authorLink": "https://reunbozdo.github.io",
-      "tags": [
-        "Puzzle",
-        "Strategy"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -2009,22 +1926,17 @@
   },
   {
     "id": 149,
-    "name": "BLOODMONEY!",
+    "name": "Bloodmoney",
     "slug": "bloodmoney",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/bloodmoney.html",
     "iconPath": "icons/bloodmoney.png",
     "extra": {
-      "id": 454,
-      "author": "SHROOMYCHRIST-STUDIOS",
-      "authorLink": "https://shroomychrist-studios.itch.io/bloodmoney",
-      "special": [
-        "port"
-      ],
       "tags": [
-        "Horror",
-        "Action"
-      ]
+        "13+",
+        "gore"
+      ],
+      "directory": "bloodmoney"
     }
   },
   {
@@ -2208,22 +2120,13 @@
   },
   {
     "id": 163,
-    "name": "Bloons TD 5",
-    "slug": "bloons-td-5",
-    "source": "gn-math",
-    "gamePath": "ga/bloons-td-5.html",
-    "iconPath": "icons/bloons-td-5.png",
+    "name": "Bloons TD5",
+    "slug": "bloons-td5",
+    "source": "truffled",
+    "gamePath": "ga/bloons-td5.html",
+    "iconPath": "icons/bloons-td5.webp",
     "extra": {
-      "id": 75,
-      "author": "Ninja Kiwi",
-      "authorLink": "https://ninjakiwi.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Tower",
-        "Strategy"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -2502,17 +2405,11 @@
     "id": 186,
     "name": "Boxing Random",
     "slug": "boxing-random",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/boxing-random.html",
-    "iconPath": "icons/boxing-random.png",
+    "iconPath": "icons/boxing-random.jpg",
     "extra": {
-      "id": 77,
-      "author": "RHM Interactive",
-      "authorLink": "https://www.twoplayergames.org",
-      "tags": [
-        "Sports",
-        "Fighting"
-      ]
+      "directory": "boxingrandom"
     }
   },
   {
@@ -3575,17 +3472,11 @@
     "id": 269,
     "name": "Cluster Rush",
     "slug": "cluster-rush",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/cluster-rush.html",
-    "iconPath": "icons/cluster-rush.png",
+    "iconPath": "icons/cluster-rush.webp",
     "extra": {
-      "id": 81,
-      "author": "Landfall",
-      "authorLink": "https://landfall.se",
-      "tags": [
-        "Action",
-        "Platformer"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -3772,38 +3663,22 @@
     "id": 285,
     "name": "Cooking Mama",
     "slug": "cooking-mama",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/cooking-mama.html",
-    "iconPath": "icons/cooking-mama.png",
+    "iconPath": "icons/cooking-mama.webp",
     "extra": {
-      "id": 681,
-      "author": "Office Create",
-      "authorLink": "https://www.cookingmama.com/",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Simulation"
-      ]
+      "frameType": "iframe"
     }
   },
   {
     "id": 286,
     "name": "Cooking Mama 2",
     "slug": "cooking-mama-2",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/cooking-mama-2.html",
-    "iconPath": "icons/cooking-mama-2.png",
+    "iconPath": "icons/cooking-mama-2.webp",
     "extra": {
-      "id": 682,
-      "author": "Office Create",
-      "authorLink": "https://www.cookingmama.com/",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Simulation"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -3970,25 +3845,6 @@
   },
   {
     "id": 300,
-    "name": "Crazy Cattle 3D",
-    "slug": "crazy-cattle-3d",
-    "source": "gn-math",
-    "gamePath": "ga/crazy-cattle-3d.html",
-    "iconPath": "icons/crazy-cattle-3d.png",
-    "extra": {
-      "id": 164,
-      "author": "4nn4t4t",
-      "authorLink": "https://4nn4t4t.itch.io/crazycattle3d",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Action"
-      ]
-    }
-  },
-  {
-    "id": 301,
     "name": "Crazy Chicken 3D",
     "slug": "crazy-chicken-3d",
     "source": "gn-math",
@@ -4004,7 +3860,7 @@
     }
   },
   {
-    "id": 302,
+    "id": 301,
     "name": "Crazy Flasher 2",
     "slug": "crazy-flasher-2",
     "source": "selenite",
@@ -4015,7 +3871,7 @@
     }
   },
   {
-    "id": 303,
+    "id": 302,
     "name": "Crazy Flasher 3",
     "slug": "crazy-flasher-3",
     "source": "selenite",
@@ -4026,7 +3882,7 @@
     }
   },
   {
-    "id": 304,
+    "id": 303,
     "name": "Crazy Flasher 4",
     "slug": "crazy-flasher-4",
     "source": "selenite",
@@ -4037,7 +3893,7 @@
     }
   },
   {
-    "id": 305,
+    "id": 304,
     "name": "Crazy Flasher 5",
     "slug": "crazy-flasher-5",
     "source": "selenite",
@@ -4048,7 +3904,7 @@
     }
   },
   {
-    "id": 306,
+    "id": 305,
     "name": "Crazy Flasher 6",
     "slug": "crazy-flasher-6",
     "source": "selenite",
@@ -4059,7 +3915,7 @@
     }
   },
   {
-    "id": 307,
+    "id": 306,
     "name": "Crazy Kitty 3D",
     "slug": "crazy-kitty-3d",
     "source": "gn-math",
@@ -4075,7 +3931,7 @@
     }
   },
   {
-    "id": 308,
+    "id": 307,
     "name": "Crazy Taxi",
     "slug": "crazy-taxi",
     "source": "selenite",
@@ -4086,7 +3942,7 @@
     }
   },
   {
-    "id": 309,
+    "id": 308,
     "name": "Crazy Tunnel 3D",
     "slug": "crazy-tunnel-3d",
     "source": "selenite",
@@ -4094,6 +3950,17 @@
     "iconPath": "icons/crazy-tunnel-3d.png",
     "extra": {
       "directory": "crazy"
+    }
+  },
+  {
+    "id": 309,
+    "name": "CrazyCattle3D, Webport",
+    "slug": "crazycattle3d-webport",
+    "source": "truffled",
+    "gamePath": "ga/crazycattle3d-webport.html",
+    "iconPath": "icons/crazycattle3d-webport.webp",
+    "extra": {
+      "frameType": "iframe"
     }
   },
   {
@@ -4208,23 +4075,11 @@
   },
   {
     "id": 320,
-    "name": "Cubefield",
+    "name": "cubefield",
     "slug": "cubefield",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/cubefield.html",
-    "iconPath": "icons/cubefield.png",
-    "extra": {
-      "id": 84,
-      "author": "Max Abernethy",
-      "authorLink": "https://max-abernethy.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Action",
-        "Endless"
-      ]
-    }
+    "iconPath": "icons/cubefield.jpg"
   },
   {
     "id": 321,
@@ -4345,34 +4200,22 @@
     "id": 329,
     "name": "Dadish 2",
     "slug": "dadish-2",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/dadish-2.html",
-    "iconPath": "icons/dadish-2.png",
+    "iconPath": "icons/dadish-2.webp",
     "extra": {
-      "id": 355,
-      "author": "Thomas K. Young",
-      "authorLink": "https://x.com/tommy_ill",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
     "id": 330,
     "name": "Dadish 3",
     "slug": "dadish-3",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/dadish-3.html",
-    "iconPath": "icons/dadish-3.png",
+    "iconPath": "icons/dadish-3.webp",
     "extra": {
-      "id": 356,
-      "author": "Thomas K. Young",
-      "authorLink": "https://x.com/tommy_ill",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -4530,20 +4373,11 @@
   },
   {
     "id": 342,
-    "name": "Death Run 3D",
+    "name": "death run 3d",
     "slug": "death-run-3d",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/death-run-3d.html",
-    "iconPath": "icons/death-run-3d.png",
-    "extra": {
-      "id": 211,
-      "author": "kevin.wang",
-      "authorLink": "https://play.google.com/store/apps/details?id=com.kevin.deathrun3d&hl=en_US",
-      "tags": [
-        "Action",
-        "Endless"
-      ]
-    }
+    "iconPath": "icons/death-run-3d.jpg"
   },
   {
     "id": 343,
@@ -4577,22 +4411,13 @@
   },
   {
     "id": 346,
-    "name": "Deltatraveler",
-    "slug": "deltatraveler",
-    "source": "gn-math",
-    "gamePath": "ga/deltatraveler.html",
-    "iconPath": "icons/deltatraveler.png",
+    "name": "Deltatraveler, Webport",
+    "slug": "deltatraveler-webport",
+    "source": "truffled",
+    "gamePath": "ga/deltatraveler-webport.html",
+    "iconPath": "icons/deltatraveler-webport.webp",
     "extra": {
-      "id": 560,
-      "author": "VyletBunni",
-      "authorLink": "https://gamejolt.com/games/deltatraveler/661464",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "RPG",
-        "Adventure"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -4934,20 +4759,11 @@
     "id": 374,
     "name": "Doom 2",
     "slug": "doom-2",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/doom-2.html",
-    "iconPath": "icons/doom-2.png",
+    "iconPath": "icons/doom-2.webp",
     "extra": {
-      "id": 602,
-      "author": "id Software",
-      "authorLink": "https://www.idsoftware.com/",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Shooting",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -5216,23 +5032,11 @@
   },
   {
     "id": 394,
-    "name": "Duck Life",
+    "name": "duck life",
     "slug": "duck-life",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/duck-life.html",
-    "iconPath": "icons/duck-life.png",
-    "extra": {
-      "id": 234,
-      "author": "Mad.com",
-      "authorLink": "https://mad.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "RPG",
-        "Sports"
-      ]
-    }
+    "iconPath": "icons/duck-life.jpg"
   },
   {
     "id": 395,
@@ -5247,83 +5051,38 @@
   },
   {
     "id": 396,
-    "name": "Duck Life 2",
+    "name": "duck life 2",
     "slug": "duck-life-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/duck-life-2.html",
-    "iconPath": "icons/duck-life-2.png",
-    "extra": {
-      "id": 235,
-      "author": "Mad.com",
-      "authorLink": "https://mad.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "RPG",
-        "Sports"
-      ]
-    }
+    "iconPath": "icons/duck-life-2.jpg"
   },
   {
     "id": 397,
     "name": "Duck Life 3",
     "slug": "duck-life-3",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/duck-life-3.html",
-    "iconPath": "icons/duck-life-3.png",
+    "iconPath": "icons/duck-life-3.webp",
     "extra": {
-      "id": 236,
-      "author": "Mad.com",
-      "authorLink": "https://mad.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "RPG",
-        "Sports"
-      ]
+      "frameType": "iframe"
     }
   },
   {
     "id": 398,
-    "name": "Duck Life 4",
+    "name": "duck life 4",
     "slug": "duck-life-4",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/duck-life-4.html",
-    "iconPath": "icons/duck-life-4.png",
-    "extra": {
-      "id": 237,
-      "author": "Mad.com",
-      "authorLink": "https://mad.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "RPG",
-        "Sports"
-      ]
-    }
+    "iconPath": "icons/duck-life-4.jpg"
   },
   {
     "id": 399,
-    "name": "Duck Life 5",
+    "name": "duck life 5",
     "slug": "duck-life-5",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/duck-life-5.html",
-    "iconPath": "icons/duck-life-5.png",
-    "extra": {
-      "id": 238,
-      "author": "Mad.com",
-      "authorLink": "https://mad.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "RPG",
-        "Sports"
-      ]
-    }
+    "iconPath": "icons/duck-life-5.jpg"
   },
   {
     "id": 400,
@@ -5390,15 +5149,13 @@
   },
   {
     "id": 406,
-    "name": "Dumb Ways to Die",
+    "name": "Dumb Ways To Die",
     "slug": "dumb-ways-to-die",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/dumb-ways-to-die.html",
-    "iconPath": "icons/dumb-ways-to-die.png",
+    "iconPath": "icons/dumb-ways-to-die.webp",
     "extra": {
-      "id": 738,
-      "author": "PlaySide Studios Ltd, Metro Trains",
-      "authorLink": "https://store.steampowered.com/app/3079280/Saihate_Station/"
+      "frameType": "iframe"
     }
   },
   {
@@ -5628,17 +5385,11 @@
     "id": 426,
     "name": "Escape Road",
     "slug": "escape-road",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/escape-road.html",
-    "iconPath": "icons/escape-road.png",
+    "iconPath": "icons/escape-road.webp",
     "extra": {
-      "id": 264,
-      "author": "AzGames",
-      "authorLink": "https://azgames.io/escape-road",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -5834,20 +5585,11 @@
     "id": 444,
     "name": "Fallout",
     "slug": "fallout",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/fallout.html",
-    "iconPath": "icons/fallout.png",
+    "iconPath": "icons/fallout.webp",
     "extra": {
-      "id": 585,
-      "author": "Bethesda Softworks",
-      "authorLink": "https://bethesda.net/en/dashboard",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "RPG",
-        "Adventure"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -5880,63 +5622,27 @@
   },
   {
     "id": 447,
-    "name": "Fancy Pants Adventure",
+    "name": "fancy pants adventure",
     "slug": "fancy-pants-adventure",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/fancy-pants-adventure.html",
-    "iconPath": "icons/fancy-pants-adventure.png",
-    "extra": {
-      "id": 333,
-      "author": "Brad Borne",
-      "authorLink": "https://www.bornegames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/fancy-pants-adventure.jpg"
   },
   {
     "id": 448,
-    "name": "Fancy Pants Adventure 2",
+    "name": "fancy pants adventure 2",
     "slug": "fancy-pants-adventure-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/fancy-pants-adventure-2.html",
-    "iconPath": "icons/fancy-pants-adventure-2.png",
-    "extra": {
-      "id": 334,
-      "author": "Brad Borne",
-      "authorLink": "https://www.bornegames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/fancy-pants-adventure-2.jpg"
   },
   {
     "id": 449,
-    "name": "Fancy Pants Adventure 3",
+    "name": "fancy pants adventure 3",
     "slug": "fancy-pants-adventure-3",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/fancy-pants-adventure-3.html",
-    "iconPath": "icons/fancy-pants-adventure-3.png",
-    "extra": {
-      "id": 335,
-      "author": "Brad Borne",
-      "authorLink": "https://www.bornegames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/fancy-pants-adventure-3.jpg"
   },
   {
     "id": 450,
@@ -6145,17 +5851,11 @@
     "id": 464,
     "name": "Final Fantasy VII",
     "slug": "final-fantasy-vii",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/final-fantasy-vii.html",
-    "iconPath": "icons/final-fantasy-vii.png",
+    "iconPath": "icons/final-fantasy-vii.webp",
     "extra": {
-      "id": 654,
-      "author": "Square Enix",
-      "authorLink": "https://ffvii.square-enix-games.com/en-us",
-      "tags": [
-        "RPG",
-        "Adventure"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -6220,6 +5920,17 @@
   },
   {
     "id": 470,
+    "name": "Fireboy & Watergirl 2",
+    "slug": "fireboy-and-watergirl-2",
+    "source": "selenite",
+    "gamePath": "ga/fireboy-and-watergirl-2.html",
+    "iconPath": "icons/fireboy-and-watergirl-2.jpeg",
+    "extra": {
+      "directory": "fireboywatergirl2"
+    }
+  },
+  {
+    "id": 471,
     "name": "Fireboy & Watergirl 4",
     "slug": "fireboy-and-watergirl-4",
     "source": "selenite",
@@ -6230,7 +5941,7 @@
     }
   },
   {
-    "id": 471,
+    "id": 472,
     "name": "Fireboy and Watergirl",
     "slug": "fireboy-and-watergirl",
     "source": "truffled",
@@ -6238,26 +5949,6 @@
     "iconPath": "icons/fireboy-and-watergirl.webp",
     "extra": {
       "frameType": "iframe"
-    }
-  },
-  {
-    "id": 472,
-    "name": "Fireboy and Watergirl 2",
-    "slug": "fireboy-and-watergirl-2",
-    "source": "gn-math",
-    "gamePath": "ga/fireboy-and-watergirl-2.html",
-    "iconPath": "icons/fireboy-and-watergirl-2.png",
-    "extra": {
-      "id": 88,
-      "author": "Oslo Albet",
-      "authorLink": "https://www.osloalbet.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Platformer"
-      ]
     }
   },
   {
@@ -6398,20 +6089,11 @@
     "id": 482,
     "name": "Five Nights at Freddy's",
     "slug": "five-nights-at-freddy-s",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/five-nights-at-freddy-s.html",
-    "iconPath": "icons/five-nights-at-freddy-s.png",
+    "iconPath": "icons/five-nights-at-freddy-s.jpg",
     "extra": {
-      "id": 38,
-      "author": "Scott Cawthon",
-      "authorLink": "https://scottgames.com",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Survival"
-      ]
+      "directory": "fnaf"
     }
   },
   {
@@ -6605,19 +6287,13 @@
   },
   {
     "id": 495,
-    "name": "Five Nights at Winston's",
-    "slug": "five-nights-at-winston-s",
-    "source": "gn-math",
-    "gamePath": "ga/five-nights-at-winston-s.html",
-    "iconPath": "icons/five-nights-at-winston-s.png",
+    "name": "Five Nights at Winstons",
+    "slug": "five-nights-at-winstons",
+    "source": "selenite",
+    "gamePath": "ga/five-nights-at-winstons.html",
+    "iconPath": "icons/five-nights-at-winstons.ico",
     "extra": {
-      "id": 204,
-      "author": "lax1dude",
-      "authorLink": "https://lax1dude.net",
-      "tags": [
-        "Horror",
-        "Survival"
-      ]
+      "directory": "fnaw"
     }
   },
   {
@@ -8487,16 +8163,11 @@
     "id": 629,
     "name": "Google Baseball",
     "slug": "google-baseball",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/google-baseball.html",
-    "iconPath": "icons/google-baseball.png",
+    "iconPath": "icons/google-baseball.webp",
     "extra": {
-      "id": 257,
-      "author": "Google",
-      "authorLink": "https://google.com",
-      "tags": [
-        "Sports"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -8927,22 +8598,13 @@
   },
   {
     "id": 664,
-    "name": "Half Life: Opposing Force",
+    "name": "Half life: Opposing Force",
     "slug": "half-life-opposing-force",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/half-life-opposing-force.html",
-    "iconPath": "icons/half-life-opposing-force.png",
+    "iconPath": "icons/half-life-opposing-force.webp",
     "extra": {
-      "id": 693,
-      "author": "Valve",
-      "authorLink": "https://www.valvesoftware.com/en/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Shooting",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -8960,34 +8622,20 @@
     "id": 666,
     "name": "Happy Sheepies",
     "slug": "happy-sheepies",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/happy-sheepies.html",
-    "iconPath": "icons/happy-sheepies.png",
+    "iconPath": "icons/happy-sheepies.jpg",
     "extra": {
-      "id": 351,
-      "author": "Berker Games",
-      "authorLink": "https://berkergames.itch.io/happy-sheepies",
-      "tags": [
-        "Puzzle"
-      ]
+      "directory": "happy-sheepies"
     }
   },
   {
     "id": 667,
-    "name": "Happy Wheels",
+    "name": "happy wheels",
     "slug": "happy-wheels",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/happy-wheels.html",
-    "iconPath": "icons/happy-wheels.png",
-    "extra": {
-      "id": 624,
-      "author": "Jim Bonacci",
-      "authorLink": "https://totaljerkface.com/",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/happy-wheels.jpg"
   },
   {
     "id": 668,
@@ -9249,140 +8897,77 @@
     "id": 689,
     "name": "Hobo 1",
     "slug": "hobo-1",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-1.html",
     "iconPath": "icons/hobo-1.png",
     "extra": {
-      "id": 673,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "1hobo"
     }
   },
   {
     "id": 690,
     "name": "Hobo 2",
     "slug": "hobo-2",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-2.html",
     "iconPath": "icons/hobo-2.png",
     "extra": {
-      "id": 674,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "2hobo"
     }
   },
   {
     "id": 691,
     "name": "Hobo 3",
     "slug": "hobo-3",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-3.html",
     "iconPath": "icons/hobo-3.png",
     "extra": {
-      "id": 675,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "3hobo"
     }
   },
   {
     "id": 692,
     "name": "Hobo 4",
     "slug": "hobo-4",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-4.html",
     "iconPath": "icons/hobo-4.png",
     "extra": {
-      "id": 676,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "4hobo"
     }
   },
   {
     "id": 693,
     "name": "Hobo 5",
     "slug": "hobo-5",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-5.html",
     "iconPath": "icons/hobo-5.png",
     "extra": {
-      "id": 677,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "5hobo"
     }
   },
   {
     "id": 694,
     "name": "Hobo 6",
     "slug": "hobo-6",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-6.html",
     "iconPath": "icons/hobo-6.png",
     "extra": {
-      "id": 678,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "6hobo"
     }
   },
   {
     "id": 695,
     "name": "Hobo 7",
     "slug": "hobo-7",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/hobo-7.html",
     "iconPath": "icons/hobo-7.png",
     "extra": {
-      "id": 679,
-      "author": "SeethingSwarm",
-      "authorLink": "https://seethingswarm.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting",
-        "Action"
-      ]
+      "directory": "7hobo"
     }
   },
   {
@@ -9616,16 +9201,11 @@
     "id": 711,
     "name": "Idle Breakout",
     "slug": "idle-breakout",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/idle-breakout.html",
-    "iconPath": "icons/idle-breakout.png",
+    "iconPath": "icons/idle-breakout.webp",
     "extra": {
-      "id": 362,
-      "author": "Kodiqi",
-      "authorLink": "https://kodiqi.itch.io",
-      "tags": [
-        "Clicker"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -9867,20 +9447,11 @@
     "id": 730,
     "name": "Jelly Drift",
     "slug": "jelly-drift",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/jelly-drift.html",
-    "iconPath": "icons/jelly-drift.png",
+    "iconPath": "icons/jelly-drift.webp",
     "extra": {
-      "id": 543,
-      "author": "DaniDev",
-      "authorLink": "https://danidev.itch.io/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Racing"
-      ],
-      "featured": true
+      "frameType": "iframe"
     }
   },
   {
@@ -9967,32 +9538,22 @@
     "id": 737,
     "name": "Jumbo Mario",
     "slug": "jumbo-mario",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/jumbo-mario.html",
-    "iconPath": "icons/jumbo-mario.png",
+    "iconPath": "icons/jumbo-mario.webp",
     "extra": {
-      "id": 712,
-      "author": "wik",
-      "authorLink": "https://mfgg.net/index.php?act=resdb&param=02&c=2&id=41730",
-      "special": [
-        "port"
-      ]
+      "frameType": "iframe"
     }
   },
   {
     "id": 738,
-    "name": "JustFall.lol",
+    "name": "justfall.lol",
     "slug": "justfall-lol",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/justfall-lol.html",
     "iconPath": "icons/justfall-lol.png",
     "extra": {
-      "id": 365,
-      "author": "JustPlay.LOL",
-      "authorLink": "https://play.google.com/store/apps/dev?id=7065081805875144950",
-      "tags": [
-        "Action"
-      ]
+      "directory": "justfalllol"
     }
   },
   {
@@ -10014,24 +9575,13 @@
   },
   {
     "id": 740,
-    "name": "Karlson",
-    "slug": "karlson",
-    "source": "gn-math",
-    "gamePath": "ga/karlson.html",
-    "iconPath": "icons/karlson.png",
+    "name": "Karlson, Webport",
+    "slug": "karlson-webport",
+    "source": "truffled",
+    "gamePath": "ga/karlson-webport.html",
+    "iconPath": "icons/karlson-webport.webp",
     "extra": {
-      "id": 542,
-      "author": "DaniDev",
-      "authorLink": "https://danidev.itch.io/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Shooting",
-        "Action",
-        "Platformer"
-      ],
-      "featured": true
+      "frameType": "unity"
     }
   },
   {
@@ -10153,26 +9703,6 @@
   },
   {
     "id": 749,
-    "name": "Kirby ~ Soft & Wet",
-    "slug": "kirby-soft-and-wet",
-    "source": "gn-math",
-    "gamePath": "ga/kirby-soft-and-wet.html",
-    "iconPath": "icons/kirby-soft-and-wet.png",
-    "extra": {
-      "id": 692,
-      "author": "Strimp's Kitchen",
-      "authorLink": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
-  },
-  {
-    "id": 750,
     "name": "kirby 64",
     "slug": "kirby-64",
     "source": "seraph",
@@ -10180,7 +9710,7 @@
     "iconPath": "icons/kirby-64.jpg"
   },
   {
-    "id": 751,
+    "id": 750,
     "name": "kirby amazing mirror",
     "slug": "kirby-amazing-mirror",
     "source": "seraph",
@@ -10188,7 +9718,7 @@
     "iconPath": "icons/kirby-amazing-mirror.jpg"
   },
   {
-    "id": 752,
+    "id": 751,
     "name": "kirby mass attack",
     "slug": "kirby-mass-attack",
     "source": "seraph",
@@ -10196,12 +9726,23 @@
     "iconPath": "icons/kirby-mass-attack.jpg"
   },
   {
-    "id": 753,
+    "id": 752,
     "name": "kirby power paintbrush",
     "slug": "kirby-power-paintbrush",
     "source": "seraph",
     "gamePath": "ga/kirby-power-paintbrush.html",
     "iconPath": "icons/kirby-power-paintbrush.jpg"
+  },
+  {
+    "id": 753,
+    "name": "Kirby Soft And Wet, Webport",
+    "slug": "kirby-soft-and-wet-webport",
+    "source": "truffled",
+    "gamePath": "ga/kirby-soft-and-wet-webport.html",
+    "iconPath": "icons/kirby-soft-and-wet-webport.webp",
+    "extra": {
+      "frameType": "unity"
+    }
   },
   {
     "id": 754,
@@ -10296,22 +9837,13 @@
   },
   {
     "id": 761,
-    "name": "Lacey's Flash Games",
-    "slug": "lacey-s-flash-games",
-    "source": "gn-math",
-    "gamePath": "ga/lacey-s-flash-games.html",
-    "iconPath": "icons/lacey-s-flash-games.png",
+    "name": "Lacey's Flash Games, Webport",
+    "slug": "lacey-s-flash-games-webport",
+    "source": "truffled",
+    "gamePath": "ga/lacey-s-flash-games-webport.html",
+    "iconPath": "icons/lacey-s-flash-games-webport.webp",
     "extra": {
-      "id": 463,
-      "author": "ghosttundra, Euroclipse, Brand New Groove",
-      "authorLink": "https://laceysflashgames.itch.io/laceys-flash-games",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Puzzle"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -10367,63 +9899,27 @@
   },
   {
     "id": 766,
-    "name": "Learn to Fly",
+    "name": "learn to fly",
     "slug": "learn-to-fly",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/learn-to-fly.html",
-    "iconPath": "icons/learn-to-fly.png",
-    "extra": {
-      "id": 340,
-      "author": "Light Bringer Games",
-      "authorLink": "http://lightbringergames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Action",
-        "Clicker"
-      ]
-    }
+    "iconPath": "icons/learn-to-fly.jpg"
   },
   {
     "id": 767,
-    "name": "Learn to Fly 2",
+    "name": "learn to fly 2",
     "slug": "learn-to-fly-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/learn-to-fly-2.html",
-    "iconPath": "icons/learn-to-fly-2.png",
-    "extra": {
-      "id": 341,
-      "author": "Light Bringer Games",
-      "authorLink": "http://lightbringergames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Action",
-        "Clicker"
-      ]
-    }
+    "iconPath": "icons/learn-to-fly-2.jpg"
   },
   {
     "id": 768,
-    "name": "Learn to Fly 3",
+    "name": "learn to fly 3",
     "slug": "learn-to-fly-3",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/learn-to-fly-3.html",
-    "iconPath": "icons/learn-to-fly-3.png",
-    "extra": {
-      "id": 342,
-      "author": "Light Bringer Games",
-      "authorLink": "http://lightbringergames.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Action",
-        "Clicker"
-      ]
-    }
+    "iconPath": "icons/learn-to-fly-3.jpg"
   },
   {
     "id": 769,
@@ -11365,17 +10861,11 @@
     "id": 845,
     "name": "Minecraft 1.5.2",
     "slug": "minecraft-1-5-2",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/minecraft-1-5-2.html",
-    "iconPath": "icons/minecraft-1-5-2.png",
+    "iconPath": "icons/minecraft-1-5-2.webp",
     "extra": {
-      "id": 297,
-      "author": "lax1dude",
-      "authorLink": "https://eaglercraft.com",
-      "tags": [
-        "Survival",
-        "Simulation"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -11527,21 +11017,13 @@
   },
   {
     "id": 856,
-    "name": "Minesweeper Plus",
-    "slug": "minesweeper-plus",
-    "source": "gn-math",
-    "gamePath": "ga/minesweeper-plus.html",
-    "iconPath": "icons/minesweeper-plus.png",
+    "name": "Minesweeper Plus, Webport",
+    "slug": "minesweeper-plus-webport",
+    "source": "truffled",
+    "gamePath": "ga/minesweeper-plus-webport.html",
+    "iconPath": "icons/minesweeper-plus-webport.webp",
     "extra": {
-      "id": 604,
-      "author": "Jorel Simpson",
-      "authorLink": "https://jorel-simpson.itch.io/minesweeper-plus",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Puzzle"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -11675,34 +11157,22 @@
     "id": 868,
     "name": "Moto X3M",
     "slug": "moto-x3m",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/moto-x3m.html",
-    "iconPath": "icons/moto-x3m.png",
+    "iconPath": "icons/moto-x3m.jpg",
     "extra": {
-      "id": 96,
-      "author": "MadPuffers",
-      "authorLink": "https://www.madpuffers.com",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
+      "directory": "motox3m"
     }
   },
   {
     "id": 869,
     "name": "Moto X3M 2",
     "slug": "moto-x3m-2",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/moto-x3m-2.html",
     "iconPath": "icons/moto-x3m-2.png",
     "extra": {
-      "id": 97,
-      "author": "MadPuffers",
-      "authorLink": "https://www.madpuffers.com",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
+      "directory": "motox3m2"
     }
   },
   {
@@ -11726,17 +11196,11 @@
     "id": 871,
     "name": "Moto X3M Pool Party",
     "slug": "moto-x3m-pool-party",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/moto-x3m-pool-party.html",
-    "iconPath": "icons/moto-x3m-pool-party.png",
+    "iconPath": "icons/moto-x3m-pool-party.jpg",
     "extra": {
-      "id": 124,
-      "author": "MadPuffers",
-      "authorLink": "http://madpuffers.com/",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
+      "directory": "motox3m-pool"
     }
   },
   {
@@ -11931,17 +11395,11 @@
     "id": 887,
     "name": "Nazi Zombies: Portable",
     "slug": "nazi-zombies-portable",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/nazi-zombies-portable.html",
-    "iconPath": "icons/nazi-zombies-portable.png",
+    "iconPath": "icons/nazi-zombies-portable.webp",
     "extra": {
-      "id": 308,
-      "author": "nzp team",
-      "authorLink": "https://nzp-team.itch.io/nazi-zombies-portable",
-      "tags": [
-        "Shooting",
-        "Survival"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -12080,22 +11538,13 @@
   },
   {
     "id": 899,
-    "name": "Nubby's Number Factory",
-    "slug": "nubby-s-number-factory",
-    "source": "gn-math",
-    "gamePath": "ga/nubby-s-number-factory.html",
-    "iconPath": "icons/nubby-s-number-factory.png",
+    "name": "Nubbys Number Factory, Webport",
+    "slug": "nubbys-number-factory-webport",
+    "source": "truffled",
+    "gamePath": "ga/nubbys-number-factory-webport.html",
+    "iconPath": "icons/nubbys-number-factory-webport.webp",
     "extra": {
-      "id": 517,
-      "author": "MogDogBlog Productions",
-      "authorLink": "https://mogdogblog-productions.itch.io/nubbys-number-factory",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Puzzle"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -12190,24 +11639,16 @@
   },
   {
     "id": 907,
-    "name": "OMORI",
+    "name": "Omori",
     "slug": "omori",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/omori.html",
     "iconPath": "icons/omori.png",
     "extra": {
-      "id": 427,
-      "author": "Omocat",
-      "authorLink": "https://omocat.com",
-      "special": [
-        "port"
-      ],
       "tags": [
-        "RPG",
-        "Horror",
-        "Adventure"
+        "steam"
       ],
-      "featured": true
+      "directory": "omori"
     }
   },
   {
@@ -12276,18 +11717,13 @@
   },
   {
     "id": 912,
-    "name": "Oshi Oshi Punch!",
+    "name": "Oshi Oshi Punch",
     "slug": "oshi-oshi-punch",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/oshi-oshi-punch.html",
-    "iconPath": "icons/oshi-oshi-punch.png",
+    "iconPath": "icons/oshi-oshi-punch.webp",
     "extra": {
-      "id": 516,
-      "author": "Empty House Games, Shuu",
-      "authorLink": "https://emptyhousegames.itch.io/oshi-oshi-punch",
-      "tags": [
-        "Fighting"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -12418,46 +11854,6 @@
   },
   {
     "id": 923,
-    "name": "Pac Man World",
-    "slug": "pac-man-world",
-    "source": "gn-math",
-    "gamePath": "ga/pac-man-world.html",
-    "iconPath": "icons/pac-man-world.png",
-    "extra": {
-      "id": 592,
-      "author": "Full Fat Games",
-      "authorLink": "https://www.full-fat.com/",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
-  },
-  {
-    "id": 924,
-    "name": "Pac Man World 2",
-    "slug": "pac-man-world-2",
-    "source": "gn-math",
-    "gamePath": "ga/pac-man-world-2.html",
-    "iconPath": "icons/pac-man-world-2.png",
-    "extra": {
-      "id": 593,
-      "author": "Full Fat Games",
-      "authorLink": "https://www.full-fat.com/",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
-  },
-  {
-    "id": 925,
     "name": "Pac-Man Superfast",
     "slug": "pac-man-superfast",
     "source": "gn-math",
@@ -12474,7 +11870,7 @@
     }
   },
   {
-    "id": 926,
+    "id": 924,
     "name": "pacman",
     "slug": "pacman",
     "source": "seraph",
@@ -12482,7 +11878,7 @@
     "iconPath": "icons/pacman.jpg"
   },
   {
-    "id": 927,
+    "id": 925,
     "name": "PacMan (Horror)",
     "slug": "pacman-horror",
     "source": "gn-math",
@@ -12496,6 +11892,28 @@
         "Horror",
         "Action"
       ]
+    }
+  },
+  {
+    "id": 926,
+    "name": "Pacman World",
+    "slug": "pacman-world",
+    "source": "truffled",
+    "gamePath": "ga/pacman-world.html",
+    "iconPath": "icons/pacman-world.webp",
+    "extra": {
+      "frameType": "iframe"
+    }
+  },
+  {
+    "id": 927,
+    "name": "Pacman World 2",
+    "slug": "pacman-world-2",
+    "source": "truffled",
+    "gamePath": "ga/pacman-world-2.html",
+    "iconPath": "icons/pacman-world-2.webp",
+    "extra": {
+      "frameType": "iframe"
     }
   },
   {
@@ -12551,183 +11969,75 @@
   },
   {
     "id": 934,
-    "name": "Papa's Bakeria",
+    "name": "papa's bakeria",
     "slug": "papa-s-bakeria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-bakeria.html",
-    "iconPath": "icons/papa-s-bakeria.png",
-    "extra": {
-      "id": 218,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-bakeria.jpg"
   },
   {
     "id": 935,
-    "name": "Papa's Burgeria",
+    "name": "papa's burgeria",
     "slug": "papa-s-burgeria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-burgeria.html",
-    "iconPath": "icons/papa-s-burgeria.png",
-    "extra": {
-      "id": 219,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-burgeria.jpg"
   },
   {
     "id": 936,
-    "name": "Papa's Cheeseria",
+    "name": "papa's cheeseria",
     "slug": "papa-s-cheeseria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-cheeseria.html",
-    "iconPath": "icons/papa-s-cheeseria.png",
-    "extra": {
-      "id": 220,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-cheeseria.jpg"
   },
   {
     "id": 937,
-    "name": "Papa's Cupcakeria",
+    "name": "papa's cupcakeria",
     "slug": "papa-s-cupcakeria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-cupcakeria.html",
-    "iconPath": "icons/papa-s-cupcakeria.png",
-    "extra": {
-      "id": 221,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-cupcakeria.jpg"
   },
   {
     "id": 938,
-    "name": "Papa's Donuteria",
+    "name": "papa's donuteria",
     "slug": "papa-s-donuteria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-donuteria.html",
-    "iconPath": "icons/papa-s-donuteria.png",
-    "extra": {
-      "id": 222,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-donuteria.jpg"
   },
   {
     "id": 939,
-    "name": "Papa's Freezeria",
+    "name": "papa's freezeria",
     "slug": "papa-s-freezeria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-freezeria.html",
-    "iconPath": "icons/papa-s-freezeria.png",
-    "extra": {
-      "id": 223,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-freezeria.jpg"
   },
   {
     "id": 940,
-    "name": "Papa's Hot Doggeria",
-    "slug": "papa-s-hot-doggeria",
-    "source": "gn-math",
-    "gamePath": "ga/papa-s-hot-doggeria.html",
-    "iconPath": "icons/papa-s-hot-doggeria.png",
-    "extra": {
-      "id": 224,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "name": "papa's hotdoggeria",
+    "slug": "papa-s-hotdoggeria",
+    "source": "seraph",
+    "gamePath": "ga/papa-s-hotdoggeria.html",
+    "iconPath": "icons/papa-s-hotdoggeria.jpg"
   },
   {
     "id": 941,
-    "name": "Papa's Pancakeria",
+    "name": "papa's pancakeria",
     "slug": "papa-s-pancakeria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-pancakeria.html",
-    "iconPath": "icons/papa-s-pancakeria.png",
-    "extra": {
-      "id": 225,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-pancakeria.jpg"
   },
   {
     "id": 942,
-    "name": "Papa's Pastaria",
+    "name": "papa's pastaria",
     "slug": "papa-s-pastaria",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-pastaria.html",
-    "iconPath": "icons/papa-s-pastaria.png",
-    "extra": {
-      "id": 226,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-pastaria.jpg"
   },
   {
     "id": 943,
@@ -12739,23 +12049,11 @@
   },
   {
     "id": 944,
-    "name": "Papa's Scooperia",
+    "name": "papa's scooperia",
     "slug": "papa-s-scooperia",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/papa-s-scooperia.html",
-    "iconPath": "icons/papa-s-scooperia.png",
-    "extra": {
-      "id": 228,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/papa-s-scooperia.jpg"
   },
   {
     "id": 945,
@@ -12767,46 +12065,14 @@
   },
   {
     "id": 946,
-    "name": "Papa's Taco Mia",
-    "slug": "papa-s-taco-mia",
-    "source": "gn-math",
-    "gamePath": "ga/papa-s-taco-mia.html",
-    "iconPath": "icons/papa-s-taco-mia.png",
-    "extra": {
-      "id": 230,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
+    "name": "papa's wingeria",
+    "slug": "papa-s-wingeria",
+    "source": "seraph",
+    "gamePath": "ga/papa-s-wingeria.html",
+    "iconPath": "icons/papa-s-wingeria.jpg"
   },
   {
     "id": 947,
-    "name": "Papa's Wingeria",
-    "slug": "papa-s-wingeria",
-    "source": "gn-math",
-    "gamePath": "ga/papa-s-wingeria.html",
-    "iconPath": "icons/papa-s-wingeria.png",
-    "extra": {
-      "id": 231,
-      "author": "Flipline Studios",
-      "authorLink": "https://www.flipline.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Simulation",
-        "Strategy"
-      ]
-    }
-  },
-  {
-    "id": 948,
     "name": "Papas Pizzaeria",
     "slug": "papas-pizzaeria",
     "source": "truffled",
@@ -12817,7 +12083,7 @@
     }
   },
   {
-    "id": 949,
+    "id": 948,
     "name": "Papas Pizzeria",
     "slug": "papas-pizzeria",
     "source": "selenite",
@@ -12825,6 +12091,17 @@
     "iconPath": "icons/papas-pizzeria.jpeg",
     "extra": {
       "directory": "papaspizzeria"
+    }
+  },
+  {
+    "id": 949,
+    "name": "Papas Tacomia",
+    "slug": "papas-tacomia",
+    "source": "selenite",
+    "gamePath": "ga/papas-tacomia.html",
+    "iconPath": "icons/papas-tacomia.avif",
+    "extra": {
+      "directory": "papastacomia"
     }
   },
   {
@@ -13126,41 +12403,22 @@
     "id": 971,
     "name": "Pizza Tower",
     "slug": "pizza-tower",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/pizza-tower.html",
     "iconPath": "icons/pizza-tower.png",
     "extra": {
-      "id": 267,
-      "author": "Tour De Pizza, BurnedPopcorn",
-      "authorLink": "https://store.steampowered.com/app/2231450/Pizza_Tower/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ],
-      "featured": true
+      "directory": "pizza-tower"
     }
   },
   {
     "id": 972,
     "name": "Pizza Tower: Scoutdigo",
     "slug": "pizza-tower-scoutdigo",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/pizza-tower-scoutdigo.html",
-    "iconPath": "icons/pizza-tower-scoutdigo.png",
+    "iconPath": "icons/pizza-tower-scoutdigo.webp",
     "extra": {
-      "id": 628,
-      "author": "only1indigo, burnedpopcorn",
-      "authorLink": "https://gamebanana.com/wips/75923",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -13179,26 +12437,6 @@
   },
   {
     "id": 974,
-    "name": "Plants vs Zombies",
-    "slug": "plants-vs-zombies",
-    "source": "gn-math",
-    "gamePath": "ga/plants-vs-zombies.html",
-    "iconPath": "icons/plants-vs-zombies.png",
-    "extra": {
-      "id": 232,
-      "author": "PopCap Games",
-      "authorLink": "https://www.ea.com/ea-studios/popcap/plants-vs-zombies",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Tower",
-        "Strategy"
-      ]
-    }
-  },
-  {
-    "id": 975,
     "name": "Plants VS Zombies Garden Endless",
     "slug": "plants-vs-zombies-garden-endless",
     "source": "truffled",
@@ -13209,20 +12447,25 @@
     }
   },
   {
+    "id": 975,
+    "name": "Plants vs. Zombies",
+    "slug": "plants-vs-zombies",
+    "source": "selenite",
+    "gamePath": "ga/plants-vs-zombies.html",
+    "iconPath": "icons/plants-vs-zombies.png",
+    "extra": {
+      "directory": "pvz"
+    }
+  },
+  {
     "id": 976,
-    "name": "Plants vs. Zombies 2 Gardenless",
+    "name": "Plants vs. Zombies 2: Gardenless",
     "slug": "plants-vs-zombies-2-gardenless",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/plants-vs-zombies-2-gardenless.html",
     "iconPath": "icons/plants-vs-zombies-2-gardenless.png",
     "extra": {
-      "id": 597,
-      "author": "Gzh0821",
-      "authorLink": "https://pvzge.com/en/",
-      "tags": [
-        "Tower",
-        "Strategy"
-      ]
+      "directory": "pvzge"
     }
   },
   {
@@ -13332,20 +12575,11 @@
     "id": 985,
     "name": "Pokemon Emerald",
     "slug": "pokemon-emerald",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/pokemon-emerald.html",
-    "iconPath": "icons/pokemon-emerald.png",
+    "iconPath": "icons/pokemon-emerald.webp",
     "extra": {
-      "id": 506,
-      "author": "Nintendo",
-      "authorLink": "https://nintendo.com",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "RPG",
-        "Adventure"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -13658,19 +12892,13 @@
   },
   {
     "id": 1013,
-    "name": "Postal",
-    "slug": "postal",
-    "source": "gn-math",
-    "gamePath": "ga/postal.html",
-    "iconPath": "icons/postal.png",
+    "name": "Postal, Webport",
+    "slug": "postal-webport",
+    "source": "truffled",
+    "gamePath": "ga/postal-webport.html",
+    "iconPath": "icons/postal-webport.webp",
     "extra": {
-      "id": 617,
-      "author": "Stinkalistic, Running With Scissors",
-      "authorLink": "https://runningwithscissors.com/",
-      "tags": [
-        "Shooting",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -13970,41 +13198,20 @@
     "id": 1037,
     "name": "Raft Wars",
     "slug": "raft-wars",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/raft-wars.html",
-    "iconPath": "icons/raft-wars.png",
+    "iconPath": "icons/raft-wars.webp",
     "extra": {
-      "id": 344,
-      "author": "GaZZer Game",
-      "authorLink": "https://play.google.com/store/apps/dev?id=8915125137205442318",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Shooting",
-        "Strategy"
-      ]
+      "frameType": "iframe"
     }
   },
   {
     "id": 1038,
-    "name": "Raft Wars 2",
+    "name": "raft wars 2",
     "slug": "raft-wars-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/raft-wars-2.html",
-    "iconPath": "icons/raft-wars-2.png",
-    "extra": {
-      "id": 345,
-      "author": "GaZZer Game",
-      "authorLink": "https://play.google.com/store/apps/dev?id=8915125137205442318",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Shooting",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/raft-wars-2.jpg"
   },
   {
     "id": 1039,
@@ -14154,41 +13361,15 @@
     "id": 1049,
     "name": "Recoil",
     "slug": "recoil",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/recoil.html",
     "iconPath": "icons/recoil.png",
     "extra": {
-      "id": 546,
-      "author": "Martin Magini",
-      "authorLink": "https://play.fancade.com",
-      "tags": [
-        "Shooting",
-        "Action"
-      ]
+      "directory": "recoil"
     }
   },
   {
     "id": 1050,
-    "name": "Red Ball",
-    "slug": "red-ball",
-    "source": "gn-math",
-    "gamePath": "ga/red-ball.html",
-    "iconPath": "icons/red-ball.png",
-    "extra": {
-      "id": 239,
-      "author": "Yohoho Games",
-      "authorLink": "https://yohoho.games",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
-  },
-  {
-    "id": 1051,
     "name": "Red Ball 1",
     "slug": "red-ball-1",
     "source": "selenite",
@@ -14199,7 +13380,7 @@
     }
   },
   {
-    "id": 1052,
+    "id": 1051,
     "name": "Red Ball 2",
     "slug": "red-ball-2",
     "source": "gn-math",
@@ -14219,84 +13400,44 @@
     }
   },
   {
+    "id": 1052,
+    "name": "redball",
+    "slug": "redball",
+    "source": "seraph",
+    "gamePath": "ga/redball.html",
+    "iconPath": "icons/redball.jpg"
+  },
+  {
     "id": 1053,
-    "name": "Red Ball 3",
-    "slug": "red-ball-3",
-    "source": "gn-math",
-    "gamePath": "ga/red-ball-3.html",
-    "iconPath": "icons/red-ball-3.png",
-    "extra": {
-      "id": 241,
-      "author": "Yohoho Games",
-      "authorLink": "https://yohoho.games",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "name": "redball 3",
+    "slug": "redball-3",
+    "source": "seraph",
+    "gamePath": "ga/redball-3.html",
+    "iconPath": "icons/redball-3.jpg"
   },
   {
     "id": 1054,
-    "name": "Red Ball 4",
-    "slug": "red-ball-4",
-    "source": "gn-math",
-    "gamePath": "ga/red-ball-4.html",
-    "iconPath": "icons/red-ball-4.png",
-    "extra": {
-      "id": 242,
-      "author": "Yohoho Games",
-      "authorLink": "https://yohoho.games",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "name": "redball 4",
+    "slug": "redball-4",
+    "source": "seraph",
+    "gamePath": "ga/redball-4.html",
+    "iconPath": "icons/redball-4.jpg"
   },
   {
     "id": 1055,
-    "name": "Red Ball 4 Vol. 2",
-    "slug": "red-ball-4-vol-2",
-    "source": "gn-math",
-    "gamePath": "ga/red-ball-4-vol-2.html",
-    "iconPath": "icons/red-ball-4-vol-2.png",
-    "extra": {
-      "id": 243,
-      "author": "Yohoho Games",
-      "authorLink": "https://yohoho.games",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "name": "redball 4 vol 2",
+    "slug": "redball-4-vol-2",
+    "source": "seraph",
+    "gamePath": "ga/redball-4-vol-2.html",
+    "iconPath": "icons/redball-4-vol-2.jpg"
   },
   {
     "id": 1056,
-    "name": "Red Ball 4 Vol. 3",
-    "slug": "red-ball-4-vol-3",
-    "source": "gn-math",
-    "gamePath": "ga/red-ball-4-vol-3.html",
-    "iconPath": "icons/red-ball-4-vol-3.png",
-    "extra": {
-      "id": 244,
-      "author": "Yohoho Games",
-      "authorLink": "https://yohoho.games",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "name": "redball 4 vol 3",
+    "slug": "redball-4-vol-3",
+    "source": "seraph",
+    "gamePath": "ga/redball-4-vol-3.html",
+    "iconPath": "icons/redball-4-vol-3.jpg"
   },
   {
     "id": 1057,
@@ -14345,36 +13486,21 @@
   },
   {
     "id": 1060,
-    "name": "Retro Bowl",
+    "name": "retro bowl",
     "slug": "retro-bowl",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/retro-bowl.html",
-    "iconPath": "icons/retro-bowl.png",
-    "extra": {
-      "id": 33,
-      "author": "New Star Games",
-      "authorLink": "https://www.newstargames.com/",
-      "tags": [
-        "Sports",
-        "Strategy"
-      ]
-    }
+    "iconPath": "icons/retro-bowl.jpg"
   },
   {
     "id": 1061,
     "name": "Retro Bowl College",
     "slug": "retro-bowl-college",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/retro-bowl-college.html",
     "iconPath": "icons/retro-bowl-college.png",
     "extra": {
-      "id": 34,
-      "author": "New Star Games",
-      "authorLink": "https://www.newstargames.com/",
-      "tags": [
-        "Sports",
-        "Strategy"
-      ]
+      "directory": "retrobowlcollege"
     }
   },
   {
@@ -14407,103 +13533,43 @@
   },
   {
     "id": 1064,
-    "name": "Riddle School",
+    "name": "riddle school",
     "slug": "riddle-school",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-school.html",
-    "iconPath": "icons/riddle-school.png",
-    "extra": {
-      "id": 287,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-school.jpg"
   },
   {
     "id": 1065,
-    "name": "Riddle School 2",
+    "name": "riddle school 2",
     "slug": "riddle-school-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-school-2.html",
-    "iconPath": "icons/riddle-school-2.png",
-    "extra": {
-      "id": 288,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-school-2.jpg"
   },
   {
     "id": 1066,
-    "name": "Riddle School 3",
+    "name": "riddle school 3",
     "slug": "riddle-school-3",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-school-3.html",
-    "iconPath": "icons/riddle-school-3.png",
-    "extra": {
-      "id": 289,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-school-3.jpg"
   },
   {
     "id": 1067,
-    "name": "Riddle School 4",
+    "name": "riddle school 4",
     "slug": "riddle-school-4",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-school-4.html",
-    "iconPath": "icons/riddle-school-4.png",
-    "extra": {
-      "id": 290,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-school-4.jpg"
   },
   {
     "id": 1068,
-    "name": "Riddle School 5",
+    "name": "riddle school 5",
     "slug": "riddle-school-5",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-school-5.html",
-    "iconPath": "icons/riddle-school-5.png",
-    "extra": {
-      "id": 291,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-school-5.jpg"
   },
   {
     "id": 1069,
@@ -14529,43 +13595,19 @@
   },
   {
     "id": 1071,
-    "name": "Riddle Transfer",
+    "name": "riddle transfer",
     "slug": "riddle-transfer",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-transfer.html",
-    "iconPath": "icons/riddle-transfer.png",
-    "extra": {
-      "id": 292,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-transfer.jpg"
   },
   {
     "id": 1072,
-    "name": "Riddle Transfer 2",
+    "name": "riddle transfer 2",
     "slug": "riddle-transfer-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/riddle-transfer-2.html",
-    "iconPath": "icons/riddle-transfer-2.png",
-    "extra": {
-      "id": 293,
-      "author": "JonBro",
-      "authorLink": "https://jonbro.newgrounds.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle",
-        "Adventure"
-      ]
-    }
+    "iconPath": "icons/riddle-transfer-2.jpg"
   },
   {
     "id": 1073,
@@ -14890,23 +13932,11 @@
   },
   {
     "id": 1096,
-    "name": "Run 2",
+    "name": "run 2",
     "slug": "run-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/run-2.html",
-    "iconPath": "icons/run-2.png",
-    "extra": {
-      "id": 176,
-      "author": "Joseph Cloutier",
-      "authorLink": "https://player03.com",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Endless"
-      ]
-    }
+    "iconPath": "icons/run-2.jpg"
   },
   {
     "id": 1097,
@@ -15027,16 +14057,11 @@
     "id": 1106,
     "name": "Sandboxels",
     "slug": "sandboxels",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/sandboxels.html",
     "iconPath": "icons/sandboxels.png",
     "extra": {
-      "id": 309,
-      "author": "R74N",
-      "authorLink": "https://store.steampowered.com/app/3664820/Sandboxels/",
-      "tags": [
-        "Simulation"
-      ]
+      "directory": "box"
     }
   },
   {
@@ -15596,22 +14621,13 @@
   },
   {
     "id": 1154,
-    "name": "Slender: The 8 Pages",
-    "slug": "slender-the-8-pages",
-    "source": "gn-math",
-    "gamePath": "ga/slender-the-8-pages.html",
-    "iconPath": "icons/slender-the-8-pages.png",
+    "name": "Slender: The 8 Pages, Webport",
+    "slug": "slender-the-8-pages-webport",
+    "source": "truffled",
+    "gamePath": "ga/slender-the-8-pages-webport.html",
+    "iconPath": "icons/slender-the-8-pages-webport.webp",
     "extra": {
-      "id": 451,
-      "author": "Parsec Productions",
-      "authorLink": "https://www.indiedb.com/games/slender-the-eight-pages/downloads/slender-v096",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Survival"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -15695,18 +14711,13 @@
   },
   {
     "id": 1161,
-    "name": "Slither.io",
-    "slug": "slither-io",
-    "source": "gn-math",
-    "gamePath": "ga/slither-io.html",
-    "iconPath": "icons/slither-io.png",
+    "name": "Slither.io, Webport",
+    "slug": "slither-io-webport",
+    "source": "truffled",
+    "gamePath": "ga/slither-io-webport.html",
+    "iconPath": "icons/slither-io-webport.webp",
     "extra": {
-      "id": 461,
-      "author": "slither.io",
-      "authorLink": "http://slither.com/io",
-      "tags": [
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -15805,16 +14816,11 @@
     "id": 1169,
     "name": "Smash Karts",
     "slug": "smash-karts",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/smash-karts.html",
-    "iconPath": "icons/smash-karts.png",
+    "iconPath": "icons/smash-karts.webp",
     "extra": {
-      "id": 370,
-      "author": "Tall Team",
-      "authorLink": "https://tall.team/",
-      "tags": [
-        "Racing"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -15851,17 +14857,11 @@
     "id": 1173,
     "name": "Snow Rider 3D",
     "slug": "snow-rider-3d",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/snow-rider-3d.html",
-    "iconPath": "icons/snow-rider-3d.png",
+    "iconPath": "icons/snow-rider-3d.webp",
     "extra": {
-      "id": 119,
-      "author": "gamebiz",
-      "authorLink": "https://gamebiz.com/",
-      "tags": [
-        "Racing",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -16059,17 +15059,6 @@
   },
   {
     "id": 1190,
-    "name": "Sonic EXE",
-    "slug": "sonic-exe",
-    "source": "truffled",
-    "gamePath": "ga/sonic-exe.html",
-    "iconPath": "icons/sonic-exe.webp",
-    "extra": {
-      "frameType": "iframe"
-    }
-  },
-  {
-    "id": 1191,
     "name": "Sonic Jam",
     "slug": "sonic-jam",
     "source": "truffled",
@@ -16080,7 +15069,7 @@
     }
   },
   {
-    "id": 1192,
+    "id": 1191,
     "name": "Sonic Mania",
     "slug": "sonic-mania",
     "source": "gn-math",
@@ -16100,7 +15089,7 @@
     }
   },
   {
-    "id": 1193,
+    "id": 1192,
     "name": "Sonic R",
     "slug": "sonic-r",
     "source": "truffled",
@@ -16111,7 +15100,7 @@
     }
   },
   {
-    "id": 1194,
+    "id": 1193,
     "name": "Sonic Robo Blast 2",
     "slug": "sonic-robo-blast-2",
     "source": "truffled",
@@ -16122,7 +15111,7 @@
     }
   },
   {
-    "id": 1195,
+    "id": 1194,
     "name": "Sonic Robo Blast 2 KART",
     "slug": "sonic-robo-blast-2-kart",
     "source": "truffled",
@@ -16133,7 +15122,7 @@
     }
   },
   {
-    "id": 1196,
+    "id": 1195,
     "name": "sonic rush",
     "slug": "sonic-rush",
     "source": "seraph",
@@ -16141,7 +15130,7 @@
     "iconPath": "icons/sonic-rush.jpg"
   },
   {
-    "id": 1197,
+    "id": 1196,
     "name": "sonic spinball",
     "slug": "sonic-spinball",
     "source": "seraph",
@@ -16149,7 +15138,7 @@
     "iconPath": "icons/sonic-spinball.jpg"
   },
   {
-    "id": 1198,
+    "id": 1197,
     "name": "sonic the hedgehog",
     "slug": "sonic-the-hedgehog",
     "source": "seraph",
@@ -16157,7 +15146,7 @@
     "iconPath": "icons/sonic-the-hedgehog.jpg"
   },
   {
-    "id": 1199,
+    "id": 1198,
     "name": "sonic the hedgehog 2",
     "slug": "sonic-the-hedgehog-2",
     "source": "seraph",
@@ -16165,7 +15154,7 @@
     "iconPath": "icons/sonic-the-hedgehog-2.jpg"
   },
   {
-    "id": 1200,
+    "id": 1199,
     "name": "Sonic the Hedgehog 2: Community's Cut",
     "slug": "sonic-the-hedgehog-2-community-s-cut",
     "source": "gn-math",
@@ -16182,7 +15171,7 @@
     }
   },
   {
-    "id": 1201,
+    "id": 1200,
     "name": "sonic the hedgehog 3",
     "slug": "sonic-the-hedgehog-3",
     "source": "seraph",
@@ -16190,7 +15179,7 @@
     "iconPath": "icons/sonic-the-hedgehog-3.jpg"
   },
   {
-    "id": 1202,
+    "id": 1201,
     "name": "Sonic the Hedgehog 3: Angel Island Remastered",
     "slug": "sonic-the-hedgehog-3-angel-island-remastered",
     "source": "gn-math",
@@ -16207,7 +15196,7 @@
     }
   },
   {
-    "id": 1203,
+    "id": 1202,
     "name": "Sonic World Next",
     "slug": "sonic-world-next",
     "source": "truffled",
@@ -16215,6 +15204,20 @@
     "iconPath": "icons/sonic-world-next.webp",
     "extra": {
       "frameType": "iframe"
+    }
+  },
+  {
+    "id": 1203,
+    "name": "SONIC.EXE",
+    "slug": "sonic-exe",
+    "source": "selenite",
+    "gamePath": "ga/sonic-exe.html",
+    "iconPath": "icons/sonic-exe.jpg",
+    "extra": {
+      "tags": [
+        "horror"
+      ],
+      "directory": "sonic.exe"
     }
   },
   {
@@ -16241,17 +15244,11 @@
     "id": 1205,
     "name": "Sort the Court",
     "slug": "sort-the-court",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/sort-the-court.html",
-    "iconPath": "icons/sort-the-court.png",
+    "iconPath": "icons/sort-the-court.avif",
     "extra": {
-      "id": 346,
-      "author": "graebor",
-      "authorLink": "https://x.com/graebor",
-      "tags": [
-        "Strategy",
-        "Simulation"
-      ]
+      "directory": "sortthecourt"
     }
   },
   {
@@ -16301,19 +15298,13 @@
   },
   {
     "id": 1209,
-    "name": "Space Waves",
+    "name": "Space waves",
     "slug": "space-waves",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/space-waves.html",
-    "iconPath": "icons/space-waves.png",
+    "iconPath": "icons/space-waves.webp",
     "extra": {
-      "id": 117,
-      "author": "do.games",
-      "authorLink": "https://play.google.com/store/apps/dev?id=8163162718412732005&hl=en_US",
-      "tags": [
-        "Action",
-        "Rhythm"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -16884,17 +15875,11 @@
     "id": 1252,
     "name": "Stickman Climb",
     "slug": "stickman-climb",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/stickman-climb.html",
-    "iconPath": "icons/stickman-climb.png",
+    "iconPath": "icons/stickman-climb.avif",
     "extra": {
-      "id": 373,
-      "author": "No Pressure Studios",
-      "authorLink": "https://www.nopressurestudios.com",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "directory": "stickmanclimb"
     }
   },
   {
@@ -16935,16 +15920,11 @@
     "id": 1255,
     "name": "Stickman Golf",
     "slug": "stickman-golf",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/stickman-golf.html",
     "iconPath": "icons/stickman-golf.png",
     "extra": {
-      "id": 374,
-      "author": "NoodleCake",
-      "authorLink": "https://noodlecake.com",
-      "tags": [
-        "Sports"
-      ]
+      "directory": "stickmangolf"
     }
   },
   {
@@ -17344,22 +16324,11 @@
   },
   {
     "id": 1293,
-    "name": "Super Smash Flash",
+    "name": "super smash flash",
     "slug": "super-smash-flash",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/super-smash-flash.html",
-    "iconPath": "icons/super-smash-flash.png",
-    "extra": {
-      "id": 647,
-      "author": "McLeodGaming",
-      "authorLink": "https://www.mcleodgaming.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Fighting"
-      ]
-    }
+    "iconPath": "icons/super-smash-flash.jpg"
   },
   {
     "id": 1294,
@@ -17501,19 +16470,13 @@
   },
   {
     "id": 1305,
-    "name": "Survivor.io",
-    "slug": "survivor-io",
-    "source": "gn-math",
-    "gamePath": "ga/survivor-io.html",
-    "iconPath": "icons/survivor-io.png",
+    "name": "Survivor.io, Webport",
+    "slug": "survivor-io-webport",
+    "source": "truffled",
+    "gamePath": "ga/survivor-io-webport.html",
+    "iconPath": "icons/survivor-io-webport.webp",
     "extra": {
-      "id": 709,
-      "author": "Habby Pte. Ltd, madkidgames",
-      "authorLink": "https://play.google.com/store/apps/details?id=com.dxx.firenow",
-      "tags": [
-        "Action",
-        "Survival"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -17673,16 +16636,11 @@
     "id": 1318,
     "name": "Tanuki Sunset",
     "slug": "tanuki-sunset",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/tanuki-sunset.html",
-    "iconPath": "icons/tanuki-sunset.png",
+    "iconPath": "icons/tanuki-sunset.jpeg",
     "extra": {
-      "id": 305,
-      "author": "Rewind Games",
-      "authorLink": "https://store.steampowered.com/app/1251460/Tanuki_Sunset/",
-      "tags": [
-        "Racing"
-      ]
+      "directory": "tanukisunset"
     }
   },
   {
@@ -17856,24 +16814,13 @@
   },
   {
     "id": 1331,
-    "name": "Terraria",
-    "slug": "terraria",
-    "source": "gn-math",
-    "gamePath": "ga/terraria.html",
-    "iconPath": "icons/terraria.png",
+    "name": "Terraria, Webport",
+    "slug": "terraria-webport",
+    "source": "truffled",
+    "gamePath": "ga/terraria-webport.html",
+    "iconPath": "icons/terraria-webport.webp",
     "extra": {
-      "id": 669,
-      "author": "Re-Logic, Mercury Workshop",
-      "authorLink": "https://terraria.org/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Survival",
-        "Adventure",
-        "Action"
-      ],
-      "featured": true
+      "frameType": "iframe"
     }
   },
   {
@@ -18087,22 +17034,11 @@
   },
   {
     "id": 1350,
-    "name": "The Impossible Quiz",
+    "name": "the impossible quiz",
     "slug": "the-impossible-quiz",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/the-impossible-quiz.html",
-    "iconPath": "icons/the-impossible-quiz.png",
-    "extra": {
-      "id": 507,
-      "author": "SPLAPP-ME-DO",
-      "authorLink": "https://splapp-me-do.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Puzzle"
-      ]
-    }
+    "iconPath": "icons/the-impossible-quiz.jpg"
   },
   {
     "id": 1351,
@@ -18146,22 +17082,11 @@
     "id": 1354,
     "name": "The Legend of Zelda Ocarina of Time",
     "slug": "the-legend-of-zelda-ocarina-of-time",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/the-legend-of-zelda-ocarina-of-time.html",
-    "iconPath": "icons/the-legend-of-zelda-ocarina-of-time.png",
+    "iconPath": "icons/the-legend-of-zelda-ocarina-of-time.webp",
     "extra": {
-      "id": 611,
-      "author": "Nintendo",
-      "authorLink": "https://nintendo.com",
-      "special": [
-        "emulator",
-        "n64"
-      ],
-      "tags": [
-        "RPG",
-        "Adventure",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -18333,17 +17258,11 @@
     "id": 1367,
     "name": "They Are Coming",
     "slug": "they-are-coming",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/they-are-coming.html",
-    "iconPath": "icons/they-are-coming.png",
+    "iconPath": "icons/they-are-coming.webp",
     "extra": {
-      "id": 348,
-      "author": "OnHit Developments",
-      "authorLink": "https://play.google.com/store/apps/details?id=dev.onhit.theyarecoming",
-      "tags": [
-        "Action",
-        "Shooting"
-      ]
+      "directory": "theyarecoming"
     }
   },
   {
@@ -18375,42 +17294,21 @@
   },
   {
     "id": 1370,
-    "name": "This Is The Only Level",
+    "name": "this is the only level",
     "slug": "this-is-the-only-level",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/this-is-the-only-level.html",
-    "iconPath": "icons/this-is-the-only-level.png",
-    "extra": {
-      "id": 106,
-      "author": "jmtb02",
-      "authorLink": "https://jmtb02.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
-    }
+    "iconPath": "icons/this-is-the-only-level.jpg"
   },
   {
     "id": 1371,
     "name": "This Is The Only Level 2",
     "slug": "this-is-the-only-level-2",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/this-is-the-only-level-2.html",
     "iconPath": "icons/this-is-the-only-level-2.png",
     "extra": {
-      "id": 107,
-      "author": "jmtb02",
-      "authorLink": "https://jmtb02.newgrounds.com/",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Puzzle"
-      ]
+      "directory": "thisistheonlylevel2"
     }
   },
   {
@@ -18493,17 +17391,11 @@
     "id": 1378,
     "name": "Time Shooter 2",
     "slug": "time-shooter-2",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/time-shooter-2.html",
-    "iconPath": "icons/time-shooter-2.png",
+    "iconPath": "icons/time-shooter-2.webp",
     "extra": {
-      "id": 200,
-      "author": "g80g",
-      "authorLink": "https://g80g.com",
-      "tags": [
-        "Shooting",
-        "Action"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -18538,16 +17430,11 @@
     "id": 1381,
     "name": "Tiny Fishing",
     "slug": "tiny-fishing",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/tiny-fishing.html",
-    "iconPath": "icons/tiny-fishing.png",
+    "iconPath": "icons/tiny-fishing.webp",
     "extra": {
-      "id": 108,
-      "author": "Winter Studio",
-      "authorLink": "https://winterstudio.com/",
-      "tags": [
-        "Clicker"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -18563,38 +17450,24 @@
   },
   {
     "id": 1383,
-    "name": "Tomb Of The Mask",
+    "name": "Tomb of The Mask",
     "slug": "tomb-of-the-mask",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/tomb-of-the-mask.html",
     "iconPath": "icons/tomb-of-the-mask.png",
     "extra": {
-      "id": 109,
-      "author": "Happymagenta UAB",
-      "authorLink": "https://happymagenta.com/",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "directory": "tombofthemask"
     }
   },
   {
     "id": 1384,
     "name": "Tomodachi Collection",
     "slug": "tomodachi-collection",
-    "source": "gn-math",
+    "source": "truffled",
     "gamePath": "ga/tomodachi-collection.html",
-    "iconPath": "icons/tomodachi-collection.png",
+    "iconPath": "icons/tomodachi-collection.webp",
     "extra": {
-      "id": 510,
-      "author": "Nintendo",
-      "authorLink": "https://nintendo.com",
-      "special": [
-        "emulator"
-      ],
-      "tags": [
-        "Simulation"
-      ]
+      "frameType": "iframe"
     }
   },
   {
@@ -18872,17 +17745,11 @@
     "id": 1405,
     "name": "Tunnel Rush",
     "slug": "tunnel-rush",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/tunnel-rush.html",
-    "iconPath": "icons/tunnel-rush.png",
+    "iconPath": "icons/tunnel-rush.jpg",
     "extra": {
-      "id": 206,
-      "author": "Deer Cat Games",
-      "authorLink": "http://www.deercatgames.com",
-      "tags": [
-        "Action",
-        "Endless"
-      ]
+      "directory": "tunnelrush"
     }
   },
   {
@@ -18990,13 +17857,17 @@
   },
   {
     "id": 1415,
-    "name": "Ultrakill, Webport",
-    "slug": "ultrakill-webport",
-    "source": "truffled",
-    "gamePath": "ga/ultrakill-webport.html",
-    "iconPath": "icons/ultrakill-webport.webp",
+    "name": "Ultrakill",
+    "slug": "ultrakill",
+    "source": "selenite",
+    "gamePath": "ga/ultrakill.html",
+    "iconPath": "icons/ultrakill.png",
     "extra": {
-      "frameType": "iframe"
+      "tags": [
+        "steam",
+        "top"
+      ],
+      "directory": "ultrakill"
     }
   },
   {
@@ -19123,19 +17994,16 @@
   },
   {
     "id": 1426,
-    "name": "Untitled Goose Game",
+    "name": "UNTITLED GOOSE GAME",
     "slug": "untitled-goose-game",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/untitled-goose-game.html",
     "iconPath": "icons/untitled-goose-game.png",
     "extra": {
-      "id": 718,
-      "author": "House House",
-      "authorLink": "https://store.steampowered.com/app/837470/Untitled_Goose_Game/",
-      "special": [
-        "port"
+      "tags": [
+        "steam"
       ],
-      "featured": true
+      "directory": "untitledgoosegame"
     }
   },
   {
@@ -19195,23 +18063,11 @@
   },
   {
     "id": 1432,
-    "name": "Vex 2",
+    "name": "vex 2",
     "slug": "vex-2",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/vex-2.html",
-    "iconPath": "icons/vex-2.png",
-    "extra": {
-      "id": 46,
-      "author": "Lorenzo De Carlo",
-      "authorLink": "https://nl.linkedin.com/in/lorenzodecarlo",
-      "special": [
-        "flash"
-      ],
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/vex-2.jpg"
   },
   {
     "id": 1433,
@@ -19252,37 +18108,19 @@
   },
   {
     "id": 1435,
-    "name": "Vex 4",
+    "name": "vex 4",
     "slug": "vex-4",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/vex-4.html",
-    "iconPath": "icons/vex-4.png",
-    "extra": {
-      "id": 49,
-      "author": "Lorenzo De Carlo",
-      "authorLink": "https://nl.linkedin.com/in/lorenzodecarlo",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/vex-4.jpg"
   },
   {
     "id": 1436,
-    "name": "Vex 5",
+    "name": "vex 5",
     "slug": "vex-5",
-    "source": "gn-math",
+    "source": "seraph",
     "gamePath": "ga/vex-5.html",
-    "iconPath": "icons/vex-5.png",
-    "extra": {
-      "id": 50,
-      "author": "Lorenzo De Carlo",
-      "authorLink": "https://nl.linkedin.com/in/lorenzodecarlo",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
-    }
+    "iconPath": "icons/vex-5.jpg"
   },
   {
     "id": 1437,
@@ -19322,17 +18160,11 @@
     "id": 1439,
     "name": "Vex 8",
     "slug": "vex-8",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/vex-8.html",
-    "iconPath": "icons/vex-8.png",
+    "iconPath": "icons/vex-8.jpeg",
     "extra": {
-      "id": 53,
-      "author": "Lorenzo De Carlo",
-      "authorLink": "https://nl.linkedin.com/in/lorenzodecarlo",
-      "tags": [
-        "Platformer",
-        "Action"
-      ]
+      "directory": "vex-8"
     }
   },
   {
@@ -19552,19 +18384,13 @@
   },
   {
     "id": 1457,
-    "name": "Waterworks!",
+    "name": "Waterworks",
     "slug": "waterworks",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/waterworks.html",
     "iconPath": "icons/waterworks.png",
     "extra": {
-      "id": 594,
-      "author": "scriptwelder",
-      "authorLink": "https://scriptwelder.itch.io/waterworks",
-      "tags": [
-        "Horror",
-        "Adventure"
-      ]
+      "directory": "waterworks"
     }
   },
   {
@@ -19579,17 +18405,11 @@
     "id": 1459,
     "name": "We Become What We Behold",
     "slug": "we-become-what-we-behold",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/we-become-what-we-behold.html",
-    "iconPath": "icons/we-become-what-we-behold.png",
+    "iconPath": "icons/we-become-what-we-behold.webp",
     "extra": {
-      "id": 671,
-      "author": "Ncase",
-      "authorLink": "https://ncase.itch.io/wbwwb",
-      "tags": [
-        "Puzzle",
-        "Simulation"
-      ]
+      "directory": "wbwwb"
     }
   },
   {
@@ -20001,20 +18821,17 @@
     "id": 1489,
     "name": "Yandere Simulator",
     "slug": "yandere-simulator",
-    "source": "gn-math",
+    "source": "selenite",
     "gamePath": "ga/yandere-simulator.html",
     "iconPath": "icons/yandere-simulator.png",
     "extra": {
-      "id": 554,
-      "author": "YandereDev",
-      "authorLink": "https://yanderesimulator.com/",
-      "special": [
-        "port"
-      ],
       "tags": [
-        "Action",
-        "Simulation"
-      ]
+        "steam",
+        "18+",
+        "gore",
+        "top"
+      ],
+      "directory": "yandere-simulator"
     }
   },
   {
@@ -20077,24 +18894,13 @@
   },
   {
     "id": 1495,
-    "name": "Yume Nikki",
-    "slug": "yume-nikki",
-    "source": "gn-math",
-    "gamePath": "ga/yume-nikki.html",
-    "iconPath": "icons/yume-nikki.png",
+    "name": "Yume Nikki, Webport",
+    "slug": "yume-nikki-webport",
+    "source": "truffled",
+    "gamePath": "ga/yume-nikki-webport.html",
+    "iconPath": "icons/yume-nikki-webport.webp",
     "extra": {
-      "id": 433,
-      "author": "kikiyama",
-      "authorLink": "https://store.steampowered.com/app/650700/Yume_Nikki/",
-      "special": [
-        "port"
-      ],
-      "tags": [
-        "Horror",
-        "Adventure",
-        "RPG"
-      ],
-      "featured": true
+      "frameType": "iframe"
     }
   },
   {
