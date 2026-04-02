@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+  <script src="/js/all.min.js" async type="88e0a32b1efc6a7e3d232d6e-text/javascript"></script>
+
+<html>
+ <head>
+ <script src='jquery.min.js' type="88e0a32b1efc6a7e3d232d6e-text/javascript"></script> 
+
+ <script src='etc.js' type="88e0a32b1efc6a7e3d232d6e-text/javascript"></script> 
+ <script src="circle-game.js" type="88e0a32b1efc6a7e3d232d6e-text/javascript"></script> 
+ <script type="88e0a32b1efc6a7e3d232d6e-text/javascript">
+  $(document).ready(function() {
+    if(isCanvasSupported())
+      cg.init()
+    else
+      $(document.body).html("<style type='text/css'>p {text-align: center} body {padding: 10px}</style><p>You browser does not support HTML5, which is required to run this game.</p><p>I recommend Google Chrome <br /><a href='http://www.google.com/chrome'><img src='' /></a></p>")
+  })
+</script> 
+ <style type='text/css'>
+body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  background-color: black;
+}
+</style> 
+  
+</head>
+   <body>
+<canvas></canvas>
+
+<script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="88e0a32b1efc6a7e3d232d6e-|49" defer></script>
