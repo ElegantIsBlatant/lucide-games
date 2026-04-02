@@ -1,0 +1,27 @@
+name: backblaze
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - metadata.json
+      - ga/**
+      - icons/**
+      - .github/workflows/sync-backblaze.yml
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      RCLONE_CONFIG_B2REMOTE_TYPE: b2
+      RCLONE_CONFIG_B2REMOTE_ACCOUNT: ${{ secrets.B2_ACCOUNT_ID }}
+      RCLONE_CONFIG_B2REMOTE_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+      RCLONE_CONFIG_B2REMOTE_HARD_DELETE: "true"
+      BUCKET: ${{ secrets.B2_BUCKET }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -fsSL https://rclone.org/install.sh | sudo bash
+      - run: |
+          rclone sync --fast-list --checksum ga "b2remote:$BUCKET/ga"
+          rclone sync --fast-list --checksum icons "b2remote:$BUCKET/icons"
+          rclone copyto --checksum metadata.json "b2remote:$BUCKET/metadata.json"

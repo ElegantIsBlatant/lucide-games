@@ -5,3 +5,6 @@
 !ga/**
 !icons/
 !icons/**
+!.github/
+!.github/workflows/
+!.github/workflows/**
